@@ -1,0 +1,299 @@
+﻿namespace TNG_TaiSan.PhanQuyen
+{
+    partial class frmPhanQuyenChiNhanh_Them
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.layoutControlItem1 = new DevExpress.XtraLayout.LayoutControlItem();
+            this.cbbChiNhanh = new VSCM.Base.Controls.ucSearchLookupEdit();
+            this.gridView3 = new DevExpress.XtraGrid.Views.Grid.GridView();
+            this.gridColumn2 = new DevExpress.XtraGrid.Columns.GridColumn();
+            this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
+            this.cbbNhanVien = new VSCM.Base.Controls.ucSearchLookupEdit();
+            this.gridView4 = new DevExpress.XtraGrid.Views.Grid.GridView();
+            this.gridColumn4 = new DevExpress.XtraGrid.Columns.GridColumn();
+            this.gridColumn5 = new DevExpress.XtraGrid.Columns.GridColumn();
+            this.gridColumn6 = new DevExpress.XtraGrid.Columns.GridColumn();
+            this.gridColumn7 = new DevExpress.XtraGrid.Columns.GridColumn();
+            this.gridColumn8 = new DevExpress.XtraGrid.Columns.GridColumn();
+            this.layoutControlGroup1 = new DevExpress.XtraLayout.LayoutControlGroup();
+            this.layoutControlItem2 = new DevExpress.XtraLayout.LayoutControlItem();
+            this.btnHuy = new VSCM.Base.Controls.ucButton();
+            this.btnLuu = new VSCM.Base.Controls.ucButton();
+            ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.cbbChiNhanh.Properties)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.gridView3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.layoutControl1)).BeginInit();
+            this.layoutControl1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.cbbNhanVien.Properties)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.gridView4)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem2)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // layoutControlItem1
+            // 
+            this.layoutControlItem1.Control = this.cbbChiNhanh;
+            this.layoutControlItem1.CustomizationFormText = "Chi nhánh:";
+            this.layoutControlItem1.Location = new System.Drawing.Point(0, 0);
+            this.layoutControlItem1.Name = "layoutControlItem1";
+            this.layoutControlItem1.Size = new System.Drawing.Size(460, 28);
+            this.layoutControlItem1.Text = "Chi nhánh:";
+            this.layoutControlItem1.TextSize = new System.Drawing.Size(98, 16);
+            // 
+            // cbbChiNhanh
+            // 
+            this.cbbChiNhanh.FieldGroup = "";
+            this.cbbChiNhanh.FieldName = "";
+            this.cbbChiNhanh.Location = new System.Drawing.Point(113, 12);
+            this.cbbChiNhanh.Margin = new System.Windows.Forms.Padding(4);
+            this.cbbChiNhanh.Name = "cbbChiNhanh";
+            this.cbbChiNhanh.Properties.AutoHeight = false;
+            this.cbbChiNhanh.Properties.BestFitMode = DevExpress.XtraEditors.Controls.BestFitMode.BestFitResizePopup;
+            this.cbbChiNhanh.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
+            new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
+            this.cbbChiNhanh.Properties.DisplayMember = "TenChiNhanh";
+            this.cbbChiNhanh.Properties.NullText = "";
+            this.cbbChiNhanh.Properties.ValueMember = "MaChiNhanh";
+            this.cbbChiNhanh.Properties.View = this.gridView3;
+            this.cbbChiNhanh.Size = new System.Drawing.Size(355, 24);
+            this.cbbChiNhanh.StyleController = this.layoutControl1;
+            this.cbbChiNhanh.TabIndex = 675;
+            this.cbbChiNhanh.EditValueChanged += new System.EventHandler(this.cbbChiNhanh_EditValueChanged);
+            // 
+            // gridView3
+            // 
+            this.gridView3.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {
+            this.gridColumn2});
+            this.gridView3.FocusRectStyle = DevExpress.XtraGrid.Views.Grid.DrawFocusRectStyle.RowFocus;
+            this.gridView3.Name = "gridView3";
+            this.gridView3.OptionsSelection.EnableAppearanceFocusedCell = false;
+            this.gridView3.OptionsView.ShowGroupPanel = false;
+            // 
+            // gridColumn2
+            // 
+            this.gridColumn2.Caption = "Chi nhánh";
+            this.gridColumn2.FieldName = "TenChiNhanh";
+            this.gridColumn2.Name = "gridColumn2";
+            this.gridColumn2.Visible = true;
+            this.gridColumn2.VisibleIndex = 0;
+            // 
+            // layoutControl1
+            // 
+            this.layoutControl1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+                        | System.Windows.Forms.AnchorStyles.Right)));
+            this.layoutControl1.Controls.Add(this.cbbNhanVien);
+            this.layoutControl1.Controls.Add(this.cbbChiNhanh);
+            this.layoutControl1.Location = new System.Drawing.Point(-2, 3);
+            this.layoutControl1.Name = "layoutControl1";
+            this.layoutControl1.Root = this.layoutControlGroup1;
+            this.layoutControl1.Size = new System.Drawing.Size(480, 74);
+            this.layoutControl1.TabIndex = 430;
+            this.layoutControl1.Text = "layoutControl1";
+            // 
+            // cbbNhanVien
+            // 
+            this.cbbNhanVien.FieldGroup = "";
+            this.cbbNhanVien.FieldName = "";
+            this.cbbNhanVien.Location = new System.Drawing.Point(113, 40);
+            this.cbbNhanVien.Margin = new System.Windows.Forms.Padding(4);
+            this.cbbNhanVien.Name = "cbbNhanVien";
+            this.cbbNhanVien.Properties.AutoHeight = false;
+            this.cbbNhanVien.Properties.BestFitMode = DevExpress.XtraEditors.Controls.BestFitMode.BestFitResizePopup;
+            this.cbbNhanVien.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
+            new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
+            this.cbbNhanVien.Properties.DisplayMember = "TenDayDu";
+            this.cbbNhanVien.Properties.NullText = "";
+            this.cbbNhanVien.Properties.ValueMember = "MaNhanVien";
+            this.cbbNhanVien.Properties.View = this.gridView4;
+            this.cbbNhanVien.Size = new System.Drawing.Size(355, 22);
+            this.cbbNhanVien.StyleController = this.layoutControl1;
+            this.cbbNhanVien.TabIndex = 449;
+            this.cbbNhanVien.EditValueChanged += new System.EventHandler(this.cbbNhanVien_EditValueChanged);
+            // 
+            // gridView4
+            // 
+            this.gridView4.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] {
+            this.gridColumn4,
+            this.gridColumn5,
+            this.gridColumn6,
+            this.gridColumn7,
+            this.gridColumn8});
+            this.gridView4.FocusRectStyle = DevExpress.XtraGrid.Views.Grid.DrawFocusRectStyle.RowFocus;
+            this.gridView4.Name = "gridView4";
+            this.gridView4.OptionsSelection.EnableAppearanceFocusedCell = false;
+            this.gridView4.OptionsView.ColumnAutoWidth = false;
+            this.gridView4.OptionsView.ShowAutoFilterRow = true;
+            this.gridView4.OptionsView.ShowGroupPanel = false;
+            // 
+            // gridColumn4
+            // 
+            this.gridColumn4.Caption = "Mã nhân viên";
+            this.gridColumn4.FieldName = "MaNhanVien";
+            this.gridColumn4.Name = "gridColumn4";
+            this.gridColumn4.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains;
+            this.gridColumn4.Visible = true;
+            this.gridColumn4.VisibleIndex = 0;
+            this.gridColumn4.Width = 123;
+            // 
+            // gridColumn5
+            // 
+            this.gridColumn5.Caption = "Tên nhân viên";
+            this.gridColumn5.FieldName = "TenDayDu";
+            this.gridColumn5.Name = "gridColumn5";
+            this.gridColumn5.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains;
+            this.gridColumn5.Visible = true;
+            this.gridColumn5.VisibleIndex = 1;
+            this.gridColumn5.Width = 128;
+            // 
+            // gridColumn6
+            // 
+            this.gridColumn6.Caption = "Chức vụ";
+            this.gridColumn6.FieldName = "TenChucVu";
+            this.gridColumn6.Name = "gridColumn6";
+            this.gridColumn6.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains;
+            this.gridColumn6.Visible = true;
+            this.gridColumn6.VisibleIndex = 2;
+            this.gridColumn6.Width = 96;
+            // 
+            // gridColumn7
+            // 
+            this.gridColumn7.Caption = "Bộ phận";
+            this.gridColumn7.FieldName = "TenBoPhan";
+            this.gridColumn7.Name = "gridColumn7";
+            this.gridColumn7.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains;
+            this.gridColumn7.Visible = true;
+            this.gridColumn7.VisibleIndex = 3;
+            this.gridColumn7.Width = 113;
+            // 
+            // gridColumn8
+            // 
+            this.gridColumn8.Caption = "Chi nhánh";
+            this.gridColumn8.FieldName = "TenChiNhanh";
+            this.gridColumn8.Name = "gridColumn8";
+            this.gridColumn8.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains;
+            this.gridColumn8.Visible = true;
+            this.gridColumn8.VisibleIndex = 4;
+            this.gridColumn8.Width = 151;
+            // 
+            // layoutControlGroup1
+            // 
+            this.layoutControlGroup1.CustomizationFormText = "layoutControlGroup1";
+            this.layoutControlGroup1.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.True;
+            this.layoutControlGroup1.GroupBordersVisible = false;
+            this.layoutControlGroup1.Items.AddRange(new DevExpress.XtraLayout.BaseLayoutItem[] {
+            this.layoutControlItem1,
+            this.layoutControlItem2});
+            this.layoutControlGroup1.Location = new System.Drawing.Point(0, 0);
+            this.layoutControlGroup1.Name = "layoutControlGroup1";
+            this.layoutControlGroup1.Size = new System.Drawing.Size(480, 74);
+            this.layoutControlGroup1.Text = "layoutControlGroup1";
+            this.layoutControlGroup1.TextVisible = false;
+            // 
+            // layoutControlItem2
+            // 
+            this.layoutControlItem2.Control = this.cbbNhanVien;
+            this.layoutControlItem2.CustomizationFormText = "Tên đăng nhập:";
+            this.layoutControlItem2.Location = new System.Drawing.Point(0, 28);
+            this.layoutControlItem2.Name = "layoutControlItem2";
+            this.layoutControlItem2.Size = new System.Drawing.Size(460, 26);
+            this.layoutControlItem2.Text = "Tên đăng nhập:";
+            this.layoutControlItem2.TextSize = new System.Drawing.Size(98, 17);
+            // 
+            // btnHuy
+            // 
+            this.btnHuy.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnHuy.Appearance.Font = new System.Drawing.Font("Tahoma", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnHuy.Appearance.Options.UseFont = true;
+            this.btnHuy.Image = global::TNG_TaiSan.Properties.Resources.ico_Back;
+            this.btnHuy.Location = new System.Drawing.Point(100, 82);
+            this.btnHuy.Margin = new System.Windows.Forms.Padding(4);
+            this.btnHuy.Name = "btnHuy";
+            this.btnHuy.Size = new System.Drawing.Size(89, 31);
+            this.btnHuy.TabIndex = 432;
+            this.btnHuy.Text = "&Hủy";
+            this.btnHuy.Click += new System.EventHandler(this.btnHuy_Click);
+            // 
+            // btnLuu
+            // 
+            this.btnLuu.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnLuu.Appearance.Font = new System.Drawing.Font("Tahoma", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLuu.Appearance.Options.UseFont = true;
+            this.btnLuu.Image = global::TNG_TaiSan.Properties.Resources.ico_Save;
+            this.btnLuu.Location = new System.Drawing.Point(7, 82);
+            this.btnLuu.Margin = new System.Windows.Forms.Padding(4);
+            this.btnLuu.Name = "btnLuu";
+            this.btnLuu.Size = new System.Drawing.Size(89, 31);
+            this.btnLuu.TabIndex = 431;
+            this.btnLuu.Text = "&Lưu lại";
+            this.btnLuu.Click += new System.EventHandler(this.btnLuu_Click);
+            // 
+            // frmPhanQuyenChiNhanh_Them
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(476, 117);
+            this.Controls.Add(this.layoutControl1);
+            this.Controls.Add(this.btnHuy);
+            this.Controls.Add(this.btnLuu);
+            this.Name = "frmPhanQuyenChiNhanh_Them";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Thêm phân quyền chi nhánh";
+            this.Load += new System.EventHandler(this.frmPhanQuyenChiNhanh_Them_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.cbbChiNhanh.Properties)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.gridView3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.layoutControl1)).EndInit();
+            this.layoutControl1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.cbbNhanVien.Properties)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.gridView4)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem2)).EndInit();
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private DevExpress.XtraLayout.LayoutControlItem layoutControlItem1;
+        private VSCM.Base.Controls.ucSearchLookupEdit cbbChiNhanh;
+        private DevExpress.XtraGrid.Views.Grid.GridView gridView3;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn2;
+        private DevExpress.XtraLayout.LayoutControl layoutControl1;
+        private DevExpress.XtraLayout.LayoutControlGroup layoutControlGroup1;
+        private VSCM.Base.Controls.ucButton btnHuy;
+        private VSCM.Base.Controls.ucButton btnLuu;
+        private VSCM.Base.Controls.ucSearchLookupEdit cbbNhanVien;
+        private DevExpress.XtraGrid.Views.Grid.GridView gridView4;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn4;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn5;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn6;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn7;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn8;
+        private DevExpress.XtraLayout.LayoutControlItem layoutControlItem2;
+    }
+}

@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="TNG_TaiSanDataSet" targetNamespace="http://tempuri.org/TNG_TaiSanDataSet.xsd" xmlns:mstns="http://tempuri.org/TNG_TaiSanDataSet.xsd" xmlns="http://tempuri.org/TNG_TaiSanDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="TNG_TaiSanConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="TNG_TaiSanConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.TNG_TaiSan.Properties.Settings.GlobalReference.Default.TNG_TaiSanConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="QuanLyDienNangTableAdapter" GeneratorDataComponentClassName="QuanLyDienNangTableAdapter" Name="QuanLyDienNang" UserDataComponentName="QuanLyDienNangTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="TNG_TaiSanConnectionString (Settings)" DbObjectName="TNG_TaiSan.dbo.QuanLyDienNang" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT T1_KWh, T1_VND, T2_KWh, T2_VND, T3_KWh, T3_VND, T4_KWh, T4_VND, T5_KWh, T5_VND, T6_KWh, T6_VND, T7_KWh, T7_VND, T8_KWh, T8_VND, T9_KWh, T9_VND, T10_KWh, T10_VND, T11_KWh, T11_VND, T12_KWh, T12_VND FROM dbo.QuanLyDienNang</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="T1_KWh" DataSetColumn="T1_KWh" />
+              <Mapping SourceColumn="T1_VND" DataSetColumn="T1_VND" />
+              <Mapping SourceColumn="T2_KWh" DataSetColumn="T2_KWh" />
+              <Mapping SourceColumn="T2_VND" DataSetColumn="T2_VND" />
+              <Mapping SourceColumn="T3_KWh" DataSetColumn="T3_KWh" />
+              <Mapping SourceColumn="T3_VND" DataSetColumn="T3_VND" />
+              <Mapping SourceColumn="T4_KWh" DataSetColumn="T4_KWh" />
+              <Mapping SourceColumn="T4_VND" DataSetColumn="T4_VND" />
+              <Mapping SourceColumn="T5_KWh" DataSetColumn="T5_KWh" />
+              <Mapping SourceColumn="T5_VND" DataSetColumn="T5_VND" />
+              <Mapping SourceColumn="T6_KWh" DataSetColumn="T6_KWh" />
+              <Mapping SourceColumn="T6_VND" DataSetColumn="T6_VND" />
+              <Mapping SourceColumn="T7_KWh" DataSetColumn="T7_KWh" />
+              <Mapping SourceColumn="T7_VND" DataSetColumn="T7_VND" />
+              <Mapping SourceColumn="T8_KWh" DataSetColumn="T8_KWh" />
+              <Mapping SourceColumn="T8_VND" DataSetColumn="T8_VND" />
+              <Mapping SourceColumn="T9_KWh" DataSetColumn="T9_KWh" />
+              <Mapping SourceColumn="T9_VND" DataSetColumn="T9_VND" />
+              <Mapping SourceColumn="T10_KWh" DataSetColumn="T10_KWh" />
+              <Mapping SourceColumn="T10_VND" DataSetColumn="T10_VND" />
+              <Mapping SourceColumn="T11_KWh" DataSetColumn="T11_KWh" />
+              <Mapping SourceColumn="T11_VND" DataSetColumn="T11_VND" />
+              <Mapping SourceColumn="T12_KWh" DataSetColumn="T12_KWh" />
+              <Mapping SourceColumn="T12_VND" DataSetColumn="T12_VND" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="TNG_TaiSanDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="TNG_TaiSanDataSet" msprop:Generator_UserDSName="TNG_TaiSanDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="QuanLyDienNang" msprop:Generator_TableClassName="QuanLyDienNangDataTable" msprop:Generator_TableVarName="tableQuanLyDienNang" msprop:Generator_TablePropName="QuanLyDienNang" msprop:Generator_RowDeletingName="QuanLyDienNangRowDeleting" msprop:Generator_RowChangingName="QuanLyDienNangRowChanging" msprop:Generator_RowEvHandlerName="QuanLyDienNangRowChangeEventHandler" msprop:Generator_RowDeletedName="QuanLyDienNangRowDeleted" msprop:Generator_UserTableName="QuanLyDienNang" msprop:Generator_RowChangedName="QuanLyDienNangRowChanged" msprop:Generator_RowEvArgName="QuanLyDienNangRowChangeEvent" msprop:Generator_RowClassName="QuanLyDienNangRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="T1_KWh" msprop:Generator_ColumnVarNameInTable="columnT1_KWh" msprop:Generator_ColumnPropNameInRow="T1_KWh" msprop:Generator_ColumnPropNameInTable="T1_KWhColumn" msprop:Generator_UserColumnName="T1_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T1_VND" msprop:Generator_ColumnVarNameInTable="columnT1_VND" msprop:Generator_ColumnPropNameInRow="T1_VND" msprop:Generator_ColumnPropNameInTable="T1_VNDColumn" msprop:Generator_UserColumnName="T1_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T2_KWh" msprop:Generator_ColumnVarNameInTable="columnT2_KWh" msprop:Generator_ColumnPropNameInRow="T2_KWh" msprop:Generator_ColumnPropNameInTable="T2_KWhColumn" msprop:Generator_UserColumnName="T2_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T2_VND" msprop:Generator_ColumnVarNameInTable="columnT2_VND" msprop:Generator_ColumnPropNameInRow="T2_VND" msprop:Generator_ColumnPropNameInTable="T2_VNDColumn" msprop:Generator_UserColumnName="T2_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T3_KWh" msprop:Generator_ColumnVarNameInTable="columnT3_KWh" msprop:Generator_ColumnPropNameInRow="T3_KWh" msprop:Generator_ColumnPropNameInTable="T3_KWhColumn" msprop:Generator_UserColumnName="T3_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T3_VND" msprop:Generator_ColumnVarNameInTable="columnT3_VND" msprop:Generator_ColumnPropNameInRow="T3_VND" msprop:Generator_ColumnPropNameInTable="T3_VNDColumn" msprop:Generator_UserColumnName="T3_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T4_KWh" msprop:Generator_ColumnVarNameInTable="columnT4_KWh" msprop:Generator_ColumnPropNameInRow="T4_KWh" msprop:Generator_ColumnPropNameInTable="T4_KWhColumn" msprop:Generator_UserColumnName="T4_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T4_VND" msprop:Generator_ColumnVarNameInTable="columnT4_VND" msprop:Generator_ColumnPropNameInRow="T4_VND" msprop:Generator_ColumnPropNameInTable="T4_VNDColumn" msprop:Generator_UserColumnName="T4_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T5_KWh" msprop:Generator_ColumnVarNameInTable="columnT5_KWh" msprop:Generator_ColumnPropNameInRow="T5_KWh" msprop:Generator_ColumnPropNameInTable="T5_KWhColumn" msprop:Generator_UserColumnName="T5_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T5_VND" msprop:Generator_ColumnVarNameInTable="columnT5_VND" msprop:Generator_ColumnPropNameInRow="T5_VND" msprop:Generator_ColumnPropNameInTable="T5_VNDColumn" msprop:Generator_UserColumnName="T5_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T6_KWh" msprop:Generator_ColumnVarNameInTable="columnT6_KWh" msprop:Generator_ColumnPropNameInRow="T6_KWh" msprop:Generator_ColumnPropNameInTable="T6_KWhColumn" msprop:Generator_UserColumnName="T6_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T6_VND" msprop:Generator_ColumnVarNameInTable="columnT6_VND" msprop:Generator_ColumnPropNameInRow="T6_VND" msprop:Generator_ColumnPropNameInTable="T6_VNDColumn" msprop:Generator_UserColumnName="T6_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T7_KWh" msprop:Generator_ColumnVarNameInTable="columnT7_KWh" msprop:Generator_ColumnPropNameInRow="T7_KWh" msprop:Generator_ColumnPropNameInTable="T7_KWhColumn" msprop:Generator_UserColumnName="T7_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T7_VND" msprop:Generator_ColumnVarNameInTable="columnT7_VND" msprop:Generator_ColumnPropNameInRow="T7_VND" msprop:Generator_ColumnPropNameInTable="T7_VNDColumn" msprop:Generator_UserColumnName="T7_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T8_KWh" msprop:Generator_ColumnVarNameInTable="columnT8_KWh" msprop:Generator_ColumnPropNameInRow="T8_KWh" msprop:Generator_ColumnPropNameInTable="T8_KWhColumn" msprop:Generator_UserColumnName="T8_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T8_VND" msprop:Generator_ColumnVarNameInTable="columnT8_VND" msprop:Generator_ColumnPropNameInRow="T8_VND" msprop:Generator_ColumnPropNameInTable="T8_VNDColumn" msprop:Generator_UserColumnName="T8_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T9_KWh" msprop:Generator_ColumnVarNameInTable="columnT9_KWh" msprop:Generator_ColumnPropNameInRow="T9_KWh" msprop:Generator_ColumnPropNameInTable="T9_KWhColumn" msprop:Generator_UserColumnName="T9_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T9_VND" msprop:Generator_ColumnVarNameInTable="columnT9_VND" msprop:Generator_ColumnPropNameInRow="T9_VND" msprop:Generator_ColumnPropNameInTable="T9_VNDColumn" msprop:Generator_UserColumnName="T9_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T10_KWh" msprop:Generator_ColumnVarNameInTable="columnT10_KWh" msprop:Generator_ColumnPropNameInRow="T10_KWh" msprop:Generator_ColumnPropNameInTable="T10_KWhColumn" msprop:Generator_UserColumnName="T10_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T10_VND" msprop:Generator_ColumnVarNameInTable="columnT10_VND" msprop:Generator_ColumnPropNameInRow="T10_VND" msprop:Generator_ColumnPropNameInTable="T10_VNDColumn" msprop:Generator_UserColumnName="T10_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T11_KWh" msprop:Generator_ColumnVarNameInTable="columnT11_KWh" msprop:Generator_ColumnPropNameInRow="T11_KWh" msprop:Generator_ColumnPropNameInTable="T11_KWhColumn" msprop:Generator_UserColumnName="T11_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T11_VND" msprop:Generator_ColumnVarNameInTable="columnT11_VND" msprop:Generator_ColumnPropNameInRow="T11_VND" msprop:Generator_ColumnPropNameInTable="T11_VNDColumn" msprop:Generator_UserColumnName="T11_VND" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T12_KWh" msprop:Generator_ColumnVarNameInTable="columnT12_KWh" msprop:Generator_ColumnPropNameInRow="T12_KWh" msprop:Generator_ColumnPropNameInTable="T12_KWhColumn" msprop:Generator_UserColumnName="T12_KWh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="T12_VND" msprop:Generator_ColumnVarNameInTable="columnT12_VND" msprop:Generator_ColumnPropNameInRow="T12_VND" msprop:Generator_ColumnPropNameInTable="T12_VNDColumn" msprop:Generator_UserColumnName="T12_VND" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

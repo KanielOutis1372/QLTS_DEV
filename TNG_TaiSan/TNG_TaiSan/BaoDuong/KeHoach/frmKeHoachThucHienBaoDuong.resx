@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnTaiDuLieu.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAwhJREFUOE+t
+        k1tI03EUx4+roCJKpSDSdNt/+91nW62LFUnQRUoqMp1FWW6ZVrM0LafpmpXT7Koj3SVr2kVZZTeSRfcR
+        dMGSqAjqpej2EvUQ0pu/0CQq6CHqA+fl8D3n8OWcA/A/UTL3/RJ/BVt3FKjVN4zZ23Rs48loUXwO0E49
+        6FzKCFGHNpoaUJWpAe0w1SMXr0UO/U6dHu3SDRTntwDN8Y4SZWE72/9sG61+YGbZniHYmQLjtmpiUoKG
+        SMYtITMjXC4OC2n20DZ1hTa2vwG2BSBOO18lHJ12fvhVN/W+Pc4qri/heceG07INAGljB88KCn92V5K0
+        PTXIrIih1+whFX2DdS4FgBe0A8s9ohZ13d2s9ctHUX2/haxpiueFpwGVZMHckIDJjaR05T2jXN1l7F3z
+        KEnOC4knehdKMNRhAEN5GHjRGYtofN3DvW8+i+LzFuP+x4BXN/XbmxEwgNnD0uecNL5I9vETWZEJPenX
+        kr6aDtKMZB8HoOVXgRZ1OEjjG0n2dL/jawMoYaEzClv9KpzjA1aDgLoRpm60XLcD8QUX2PuM20JOrMel
+        M5oJAHGEgRSedaD6lxLvvv+e2fyM5gUtNC+IaV4LqCs0oKnUqobaxkTpXQjN72Dv0q9zaTqESpMDBICX
+        XAC2qT0Tux9+RTWPemjhmRax7dILVtCezovO9tvQOhVIDZlgUj2zLLosPqVdFD3GA9QytZEDsA0ngOc2
+        J+KyK0811Q+ltupur+KMSGxvL0XFF0FfmA8T9hFQnLq4WUHWvCRMP6S0si68C6sNdaRvjUfAAADE3lap
+        2X6zN77yjhxffkOSzaf9Ypl7sHCsBeYmw6Y20dTUDuKZF6K3JjXQfFg6WqWrUgBI7jGgtkAssZ86pd7a
+        KeNLwjKhpFPizaHbNMcbQ9bXQGKBZshML0azW8kK8yGarWxXRpIq/fcrnLLnOSjL91Jk9TkVW6BWsfpr
+        FKu/Vp/TtEW7bPfIxEXlfbJBsdOioxNWxSVGT48ZBQCqgQ/4QdTviQF+zv9J8298AzFqD21NeFl6AAAA
+        AElFTkSuQmCC
+</value>
+  </data>
+  <data name="fg_KeHoach.ColumnInfo" xml:space="preserve">
+    <value>18,0,0,0,0,100,Columns:0{Name:"MauNen";Caption:"MauNen";Visible:False;}	1{Name:"MauChu";Caption:"MauChu";Visible:False;}	2{Name:"ID";Caption:"ID";Visible:False;}	3{Name:"TrangThai";Caption:"TrangThai";Visible:False;}	4{Name:"MaChiNhanh";Caption:"MaChiNhanh";Visible:False;}	5{Name:"NguoiTao";Caption:"NguoiTao";Visible:False;}	6{Width:40;Name:"STT";Caption:"STT";AllowMerging:True;Style:"TextAlign:CenterCenter;";}	7{Width:62;Name:"TenChiNhanh";Caption:"Chi Nhánh";Style:"TextAlign:CenterCenter;";}	8{Width:176;Name:"TenDayDu";Caption:"Người lập";}	9{Width:89;Name:"NgayTao";Caption:"Ngày lập";Style:"Format:""d"";DataType:System.DateTime;TextAlign:CenterCenter;";}	10{Width:86;Name:"TuNgay";Caption:"Ngày bắt đầu";AllowEditing:False;Style:"Format:""d"";DataType:System.DateTime;TextAlign:CenterCenter;";}	11{Width:94;Name:"DenNgay";Caption:"Ngày kết thúc";AllowEditing:False;Style:"Format:""d"";DataType:System.DateTime;TextAlign:CenterCenter;";}	12{Width:67;Name:"SL_TheoKeHoach";Caption:"SL Theo kế hoạch";Style:"Format:""N0"";DataType:System.Decimal;TextAlign:GeneralCenter;";}	13{Width:65;Name:"SL_HienCo";Caption:"SL Hiện có tại chi nhánh";Style:"DataType:System.Decimal;TextAlign:GeneralCenter;";}	14{Width:67;Name:"SL_ChoBaoDuong";Caption:"SL chờ BD";Style:"DataType:System.Decimal;TextAlign:GeneralCenter;";}	15{Width:67;Name:"SL_DangBaoDuong";Caption:"SL đang BD";Style:"DataType:System.Decimal;TextAlign:GeneralCenter;";}	16{Width:72;Name:"SL_DaBaoDuong";Caption:"SL đã BD";Style:"DataType:System.Decimal;TextAlign:GeneralCenter;";}	17{Width:101;Name:"TenDanhMuc";Caption:"Trạng thái";Style:"TextAlign:CenterCenter;";}	</value>
+  </data>
+  <data name="fg_KeHoach.StyleInfo" xml:space="preserve">
+    <value>Normal{WordWrap:True;Border:Flat,1,Gainsboro,Both;}	Alternate{WordWrap:True;}	Fixed{Display:Stack;Font:Tahoma, 8.25pt, style=Bold;BackColor:252, 213, 180;ForeColor:ControlText;Margins:1, 0, 0, 0;TextAlign:CenterCenter;TextEffect:Flat;TextDirection:Normal;ImageAlign:CenterCenter;ImageSpacing:2;Trimming:None;WordWrap:True;Border:Flat,1,ControlDark,Both;BackgroundImageLayout:Hide;}	Highlight{Font:Tahoma, 8.25pt;BackColor:Khaki;ForeColor:Black;WordWrap:True;}	Focus{Font:Tahoma, 8.25pt, style=Bold;BackColor:Khaki;ForeColor:Black;WordWrap:True;}	Editor{WordWrap:True;}	Search{BackColor:Highlight;ForeColor:HighlightText;}	Frozen{BackColor:Beige;WordWrap:True;}	NewRow{ForeColor:GrayText;WordWrap:True;}	EmptyArea{BackColor:White;WordWrap:True;Border:Flat,1,ControlDarkDark,Both;}	SelectedColumnHeader{}	SelectedRowHeader{}	GrandTotal{BackColor:Black;ForeColor:White;}	Subtotal0{BackColor:DodgerBlue;ForeColor:White;}	Subtotal1{BackColor:Goldenrod;ForeColor:White;}	Subtotal2{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal3{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal4{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal5{BackColor:ControlDarkDark;ForeColor:White;}	FilterEditor{WordWrap:True;}	FirstCustomStyle{}	FrozenAlternate{}	</value>
+  </data>
+  <data name="fgSoLuong.ColumnInfo" xml:space="preserve">
+    <value>11,0,0,0,0,100,Columns:0{Name:"ID";Caption:"  ID";Visible:False;}	1{Width:153;Name:"ID_ThoiGianDinhMuc";Caption:"ID_ThoiGianDinhMuc";Visible:False;}	2{Name:"ID_TaiSan";Caption:"ID_TaiSan";Visible:False;}	3{Width:63;Name:"STT";Caption:"STT";AllowEditing:False;Style:"TextAlign:CenterCenter;";}	4{Width:165;Name:"TenTaiSan";Caption:"Tên chủng loại";AllowEditing:False;Style:"DataType:System.String;TextAlign:LeftCenter;";}	5{Width:143;Name:"KyHieu";Caption:"Ký hiệu";AllowEditing:False;Style:"TextAlign:CenterCenter;";}	6{Width:122;Name:"KetQuaThucHien";Caption:"Kết quả thực hiện";Visible:False;AllowEditing:False;}	7{Width:72;Name:"SoLuong";Caption:"Số lượng";AllowEditing:False;Style:"Format:""N0"";DataType:System.Decimal;TextAlign:GeneralCenter;";}	8{Width:72;Name:"SL_ChoBaoDuong";Caption:"Chờ thực hiện";AllowEditing:False;Style:"Format:""N0"";DataType:System.Decimal;TextAlign:GeneralCenter;";}	9{Width:71;Name:"SL_DangBaoDuong";Caption:"Đang bảo dưỡng";AllowEditing:False;Style:"Format:""N0"";DataType:System.Decimal;TextAlign:GeneralCenter;";}	10{Width:73;Name:"SL_DaBaoDuong";Caption:"Đã bảo dưỡng";AllowEditing:False;Style:"Format:""N0"";DataType:System.Decimal;TextAlign:GeneralCenter;";}	</value>
+  </data>
+  <data name="fgSoLuong.StyleInfo" xml:space="preserve">
+    <value>Normal{WordWrap:True;Border:Flat,1,Gainsboro,Both;}	Alternate{WordWrap:True;}	Fixed{Display:Stack;Font:Tahoma, 8.25pt, style=Bold;BackColor:252, 213, 180;ForeColor:ControlText;Margins:1, 0, 0, 0;TextAlign:CenterCenter;TextEffect:Flat;TextDirection:Normal;ImageAlign:CenterCenter;ImageSpacing:2;Trimming:None;WordWrap:True;Border:Flat,1,ControlDark,Both;BackgroundImageLayout:Hide;}	Highlight{Font:Tahoma, 8.25pt;BackColor:Khaki;ForeColor:Black;WordWrap:True;}	Focus{Font:Tahoma, 8.25pt, style=Bold;BackColor:Khaki;ForeColor:Black;WordWrap:True;}	Editor{WordWrap:True;}	Search{BackColor:Highlight;ForeColor:HighlightText;}	Frozen{BackColor:Beige;WordWrap:True;}	NewRow{ForeColor:GrayText;WordWrap:True;}	EmptyArea{BackColor:White;WordWrap:True;Border:Flat,1,ControlDarkDark,Both;}	SelectedColumnHeader{}	SelectedRowHeader{}	GrandTotal{BackColor:Black;ForeColor:White;}	Subtotal0{BackColor:DodgerBlue;ForeColor:White;}	Subtotal1{BackColor:Goldenrod;ForeColor:White;}	Subtotal2{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal3{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal4{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal5{BackColor:ControlDarkDark;ForeColor:White;}	FilterEditor{WordWrap:True;}	FirstCustomStyle{}	FrozenAlternate{}	</value>
+  </data>
+  <data name="fg_LichBD.ColumnInfo" xml:space="preserve">
+    <value>15,0,0,0,0,100,Columns:0{Name:"ID";Caption:"  ID";Visible:False;}	1{Name:"ID_TaiSan";Caption:"ID_TaiSan";Visible:False;}	2{Width:54;Name:"STT";Caption:"STT";AllowEditing:False;Style:"DataType:System.Int32;Font:Microsoft Sans Serif, 8.25pt;Margins:1, 0, 0, 0;TextAlign:CenterCenter;TextEffect:Flat;TextDirection:Normal;Trimming:None;WordWrap:True;";}	3{Width:155;Name:"SoThe_TaiSan";Caption:"Số thẻ tài sản";AllowEditing:False;Style:"DataType:System.String;TextAlign:LeftCenter;";}	4{Width:252;Name:"TenTaiSan";Caption:"Tên chủng loại";AllowEditing:False;}	5{Width:255;Name:"TenMay";Caption:"Tên máy";Style:"Format:""TenMay"";";}	6{Width:102;Name:"KyHieu";Caption:"Ký hiệu";AllowEditing:False;Style:"TextAlign:CenterCenter;ImageAlign:CenterCenter;";}	7{Name:"SoMay";Caption:"Số máy";AllowEditing:False;Style:"TextAlign:CenterCenter;ImageAlign:CenterCenter;";}	8{Width:97;Name:"NgayKeHoach";Caption:"Ngày kế hoạch";AllowEditing:False;Style:"Format:""d"";DataType:System.DateTime;TextAlign:CenterCenter;ImageAlign:CenterCenter;";}	9{Name:"ThoiGianBatDau";Caption:"Thời gian bắt đầu";AllowEditing:False;Style:"Format:""d"";DataType:System.DateTime;Font:Microsoft Sans Serif, 8.25pt;Margins:1, 0, 0, 0;TextAlign:CenterCenter;TextEffect:Flat;TextDirection:Normal;Trimming:None;WordWrap:True;";}	10{Name:"ThoiGianHoanThanh";Caption:"Thời gian hoàn thành";AllowEditing:False;Style:"Format:""d"";DataType:System.DateTime;Font:Microsoft Sans Serif, 8.25pt;Margins:1, 0, 0, 0;TextAlign:CenterCenter;TextEffect:Flat;TextDirection:Normal;Trimming:None;WordWrap:True;";}	11{Width:169;Name:"TenViTri";Caption:"Vị trí";AllowEditing:False;Style:"TextAlign:LeftCenter;";}	12{Width:119;Name:"TenNhanVien";Caption:"Nhân viên thực hiện";AllowEditing:False;Style:"TextAlign:CenterCenter;";}	13{Width:93;Name:"TrangThai";Caption:"Trạng thái";AllowEditing:False;Style:"TextAlign:CenterCenter;";}	14{Width:62;Name:"DanhGia";Caption:"Thực hiện tốt";Visible:False;Style:"DataType:System.Boolean;TextAlign:LeftCenter;ImageAlign:CenterCenter;";}	</value>
+  </data>
+  <data name="fg_LichBD.StyleInfo" xml:space="preserve">
+    <value>Normal{WordWrap:True;Border:Flat,1,Gainsboro,Both;}	Alternate{WordWrap:True;}	Fixed{Display:Stack;Font:Tahoma, 8.25pt, style=Bold;BackColor:252, 213, 180;ForeColor:ControlText;Margins:1, 0, 0, 0;TextAlign:CenterCenter;TextEffect:Flat;TextDirection:Normal;ImageAlign:CenterCenter;ImageSpacing:2;Trimming:None;WordWrap:True;Border:Flat,1,ControlDark,Both;BackgroundImageLayout:Hide;}	Highlight{Font:Tahoma, 8.25pt;BackColor:Khaki;ForeColor:Black;WordWrap:True;}	Focus{Font:Tahoma, 8.25pt, style=Bold;BackColor:Khaki;ForeColor:Black;WordWrap:True;}	Editor{WordWrap:True;}	Search{BackColor:Highlight;ForeColor:HighlightText;}	Frozen{BackColor:Beige;WordWrap:True;}	NewRow{ForeColor:GrayText;WordWrap:True;}	EmptyArea{BackColor:White;WordWrap:True;Border:Flat,1,ControlDarkDark,Both;}	SelectedColumnHeader{}	SelectedRowHeader{}	GrandTotal{BackColor:Black;ForeColor:White;}	Subtotal0{BackColor:DodgerBlue;ForeColor:White;}	Subtotal1{BackColor:Goldenrod;ForeColor:White;}	Subtotal2{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal3{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal4{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal5{BackColor:ControlDarkDark;ForeColor:White;}	FilterEditor{WordWrap:True;}	FirstCustomStyle{}	FrozenAlternate{}	</value>
+  </data>
+</root>

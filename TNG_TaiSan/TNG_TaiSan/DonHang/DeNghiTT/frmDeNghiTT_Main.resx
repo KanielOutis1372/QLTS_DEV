@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnTaiDuLieu.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAwVJREFUOE+t
+        UllIlFEUPk4FFVEqBZGmM/PP3O2/YzM57ZEELVJRkstolKaTaTWWpuVoOmnlkq025DKjuZQLY1kZyUSb
+        DkEZlkRGYC+FWS9RDyG9efuVHiroIeqDj8M5nOX7uBf+K6S407/wr8B2XwKaUjuN2dp0bF+LP8++DuiY
+        HnRF0gxegfaZLqBihUdNlahILkd2/TGdHh3X/RhObwKaXDOL53lt7Myrw7TkqZklOqdgRwTMO6QJiGg0
+        +GJ7uIjzyWKLlwuzk7apC7SBEwuw1Q1B2vUqbu+2yRffDtCa95dZwf0oOa1hOs3bC7Bp7uRVjdyV2B8m
+        rIMGEe8zjJmdpGD8sKIOQM5oB5Zap+YVAwOs+esnXtLXRHZWB8uZHYBy4mGth8OiKpK7/YlRJPUbx3Y+
+        DxPrPPylvgiFGCowgCHfC3LWVQuvejcq1wx/4dk3LMYzLwAnVU/YW+E2gNnJote0GIeW1cpX4n0LRqPv
+        hX0znaOxSg5A8+8Czeq0k6phQU4OjMi73Chko8MPp7hUOLkWWBkCWoqwwgTdUSRvuMk+xPZysbAS566o
+        JwDE7gWSec2OKt8IfKLvA7O6GE1rtCjENK0J1AUa0BRqVVOtc/wU2Wh9JxuJvi8L03mUu8ytLJBzbgLb
+        3x6HS599Q2XPR2nm1SZ++NYQy2iPlrOuTdjQOiSI9JggvJJZNt/mnzd18VHjWWpZUqVYYHuvgJxaH4rz
+        7gxqSp4JbfHjMcnhE9jWnouyu0CfmQ4LThOQHLqgVY2sPspLP0Y0s358HKsNFYoCbK0Dg3KF2NoKNUce
+        jgUXPhLz8x8IcqDDxWNKJ3P7LmClZNqSahoZ2Umc6zy0J/wCTYets1W6YuUZSWoDUKs7kNhaW9WHukVw
+        jleE5HQLfMDTq3yuALKnDEIzNFNW1mC0uplsM5+nidIRaSYp1k/Yg8UnX4OUcIqilFqHZHWXSymuMoXl
+        +uTqg9qYEzNDN+ePt00KXOrvH7IjKNR/ecAsJVeNF3+G34/4O36u/6nnXwDwHTFqD222kzqgAAAAAElF
+        TkSuQmCC
+</value>
+  </data>
+  <data name="btnThem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1
+        MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAAJbSURBVDhPlZNLSJRRGIZPF+1G
+        F4rc2FUztTRNmhZZlC26YFQupEWQCymKoE1IQYK1GLBiQgsksTSFGkMcmKszjjPNOI44E1EpeckbZjNN
+        XhbuCkffzvfVnKRF1AcvnP+83/P+/zn/OYJqk1Eg1RqHLPta7GlZ81dRT5o1HomSUfCFruOwhl/CHbGg
+        LWL6JSMcXwwspxzH5t0RM2zhJlwMnsZmCtlpiYdhvAHB6Xb4JlpZ7RMOdE660DfzHv0z3QhMeXku5tOz
+        OaSXX7IcIrNlNZrHn8k3NXMyyRJqhOerDbF6M+2HKfRC+dRLDLEiw7YK9aMP5UQ9mj7VshrHargxOh/l
+        gI5JJ/Rj1cqnXmKIFbttK1E1qEXdSCVqhu6zHg+Wc0h0fpYD7GEDqj5qlV87UsEMsWKXbQXKe0tQPXQX
+        DaOPWHWygfYlFkAb93T4gfKfDOuYIVaky40oeVsk16hn4Ld+fj7VnBwv9AJTHmaIFWnWZbgUPMPr+tfq
+        kgHEECtS5aEokufgxrtiVAyUsXR9t3gZs/JtVMbPz3Gv96byy3quMkOsPAdLUejPxTn/QRT49rNOeffi
+        yusCfJ/7xgHaD9dx0pOp/MKOXGaIFSmWJTjhyZBQNvK9Waxjr9JRHMhXAXd6ruGoO0X51EsMsWKHZTEO
+        tW3DEVcyDruSWAeciTjfmccwVWn3ZWhaE5RPvcQQK5LNi5BjXw+NIwH7HBtZ9Jwnm3T9pagcuI2zPg2y
+        7euUT7059g0gViSZhVxLHB+KhaJftNUksEWKbuqfPjHE8o2kwf9qu5QQQvwAwMquhiNXBacAAAAASUVO
+        RK5CYII=
+</value>
+  </data>
+  <data name="btnSua.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
+        EwAACxMBAJqcGAAAAAd0SU1FB9gIFQ0qAAK9h/UAAALMSURBVDhPZZJpS1RRGID9GdEP6EN7BBEUVEaL
+        WYhQFEVl6VhB65cWKzBJSiwoMmghIqKIaLWwNB1zmO1mls1yNbVmnDGn1DGd7c6de2eezkxTt+WFh5dz
+        OO9zlvcU/Ip19U5Kzv3D+WyWKKl3UFxnY9FhK/nlf0dRrZWxiMJ4LEk4S9RgLJJFoWc4wsnGAKaG/v8l
+        xWdtRBIpHP4U0qCGFNBw+jVsPpWO/iQv5RhJDSydTfTe2UT/01q6b6w0RGvr7EzGVbqCOu+CmsganTmJ
+        imUgSYscZzL4mJD5CBOu5xD9wnfXAxznVv+UFOcF74Wge0jj/ZCek70ZTGH9pCJ1PWbcewo12EjodT0J
+        9yN0vxX3zUpDMBFTcQ/reATuUJoPOYlGt8fMuOck6YSVxKe9hN/so+d2Oc6rFcYV1py1810IekIZZFHs
+        FXiGRZbbGHcfI604iA9sRwlsISJX4b9VSlntQ0NQJARhIej9msnRI3hrf0Ko80i+eBvK4GYmPcfpv1rM
+        N5+LFTV2Q7DqtJ2xqIr8u/gZcvNhcWwLiq+cZGArE+IkfVeKcHoDjERSFFb/IVhRY2NU9FsWV2hvuou3
+        qYoPLy4wJG0g7ttCuPsoH6+X0iUP5tocUTSWnLAZgsJqG18nk3i/ZLhftxwifnqvrcdcNRWb2NUi2tXl
+        6kMSf8MpBEoqLX5lhyFYesLK8ITChudJaipnozoaUKWLSLXLuLt7GqZ7LkobFUryxFWdBQfaDcHiox0E
+        wwr7LWk2Fk7hzI4ZtNat5dnNg1yTglyWocELlzxgMmvExBXm7XplCBYeasc3Gmd3e5pdbXpuUYVZz7FT
+        jMvbNHa0apRlx626+NZpZlU0G4L5e1oZEW/gG1P4PJrg80iCgTyj0VSO7MtHFZ1YUiedyTC97IUhyMZc
+        UwvzKl8xt7LFQMzNEcw2Nf9E7Jpl5s5fxQUFPwA8CLqDNoXYSQAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnXoa.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAB
+        uwAAAbsBOuzj4gAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAHrSURBVDhPY/j/
+        /z9FGKsgKRiFs5aBwehkQuyr9SwsnsjiIAwSu1RR+gSkBlkczlgBlNhvovXlfWf7/1NhPr9XMTB4IMl5
+        nvBx/v2ht+v/UXf7ryC1MDm4AYsYGC7cz0j8/yw39/+zstL/h70cfs9hYPDqY2Dw3+Rs9edpcSFY7mVv
+        53+QWgwDgIo9NmvL/74cHvL/cljY/+vJif8X2pn8qbYx+nslKQ4sdi0h9v8+L3uQwXDXwQ0A4RlAifXq
+        0r9Ou9j/P2ln9/+0n9f/Q74e/8+4uf2/nJrwf7Oh2i+QGmQ9KAaA8ESggtUq4r+OWhr9P2Rs/P+wldX/
+        /ZbG/5fJCfwCyaGrR+GAcBdQ0VI5oV8HBbn+7wVK7wNiEBskBpJDV4/CaQcqWCIv/OuCEM//C0CpY0D6
+        OJQNElsiL/oLpAZZD5zRAIyqJYpSv+4L8/9/DBS+LSzwP1pR+l+kosy/2yKCYLH7IkL/lyjL/Wrn4/PG
+        MKBeTuzuU32t/1+BQu+BCrOU5f/mMTAEZDEwBGUpK/x9LyoMlntqoPN/mrb2dQwDgC4wmisv8+mpke7/
+        BmXFPyDNMDmQIY1AsadGev9BakBqYXJwA0AYJNGkIn0vl4EhEFkchEGGHPbyfIasGYRRFJGDsQoSj/8z
+        AAAwgW4fwFTIHwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="fg_DanhSach.ColumnInfo" xml:space="preserve">
+    <value>11,0,0,0,0,100,Columns:0{Name:"ID";Caption:"ID";Visible:False;}	1{Name:"iddmTrangThai";Caption:"iddmTrangThai";Visible:False;}	2{Width:74;Name:"STT";Caption:"STT";Style:"TextAlign:CenterCenter;";}	3{Width:86;Name:"TenChiNhanh";Caption:"Chi nhánh";Style:"TextAlign:CenterCenter;";}	4{Width:130;Name:"SoDeNghi";Caption:"Số đề nghị";Style:"TextAlign:LeftCenter;";}	5{Width:102;Name:"TenNCC";Caption:"Nhà cung cấp";Style:"TextAlign:LeftCenter;";}	6{Name:"NgayCanThanhToan";Caption:"Ngày thanh toán";Style:"TextAlign:CenterCenter;";}	7{Width:153;Name:"Tong";Caption:"Tổng thanh toán";Style:"Format:""N0"";DataType:System.Decimal;TextAlign:RightCenter;";}	8{Width:144;Name:"NguoiLap";Caption:"Người lập";}	9{Name:"TrangThai";Caption:"Trạng thái";Style:"TextAlign:CenterCenter;";}	10{Width:258;Name:"GhiChu";Caption:"Ghi chú";Style:"TextAlign:LeftCenter;";}	</value>
+  </data>
+  <data name="fg_DanhSach.StyleInfo" xml:space="preserve">
+    <value>Normal{WordWrap:True;Border:Flat,1,Gainsboro,Both;}	Alternate{WordWrap:True;}	Fixed{Display:Stack;Font:Tahoma, 8.25pt, style=Bold;BackColor:252, 213, 180;ForeColor:ControlText;Margins:1, 0, 0, 0;TextAlign:CenterCenter;TextEffect:Flat;TextDirection:Normal;ImageAlign:CenterCenter;ImageSpacing:2;Trimming:None;WordWrap:True;Border:Flat,1,ControlDark,Both;BackgroundImageLayout:Hide;}	Highlight{Font:Tahoma, 8.25pt;BackColor:Khaki;ForeColor:Black;WordWrap:True;}	Focus{Font:Tahoma, 8.25pt, style=Bold;BackColor:Khaki;ForeColor:Black;WordWrap:True;}	Editor{WordWrap:True;}	Search{BackColor:Highlight;ForeColor:HighlightText;}	Frozen{BackColor:Beige;WordWrap:True;}	NewRow{ForeColor:GrayText;WordWrap:True;}	EmptyArea{BackColor:White;WordWrap:True;Border:Flat,1,ControlDarkDark,Both;}	SelectedColumnHeader{}	SelectedRowHeader{}	GrandTotal{BackColor:Black;ForeColor:White;}	Subtotal0{BackColor:DodgerBlue;ForeColor:White;}	Subtotal1{BackColor:Goldenrod;ForeColor:White;}	Subtotal2{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal3{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal4{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal5{BackColor:ControlDarkDark;ForeColor:White;}	FilterEditor{WordWrap:True;}	FirstCustomStyle{}	FrozenAlternate{}	</value>
+  </data>
+  <data name="fg_chitiet.ColumnInfo" xml:space="preserve">
+    <value>8,0,0,0,0,100,Columns:0{Width:55;Name:"STT";Caption:"STT";Style:"TextAlign:CenterCenter;";}	1{Name:"SoPhieuNhap";Caption:"Số phiếu nhập";Style:"TextAlign:LeftCenter;";}	2{Name:"NgayNhap";Caption:"Ngày nhập";Style:"Format:""d"";DataType:System.DateTime;TextAlign:CenterCenter;";}	3{Width:261;Name:"NoiDung";Caption:"Nội dung";Style:"TextAlign:LeftCenter;";}	4{Width:129;Name:"GT_CanThanhToan";Caption:"Giá trị nhập";Style:"Format:""N0"";DataType:System.Decimal;TextAlign:GeneralCenter;";}	5{Name:"GT_LuyKeKyTruoc";Caption:"Giá trị đã thanh toán";Style:"Format:""N0"";DataType:System.Decimal;TextAlign:GeneralCenter;";}	6{Name:"GT_KyNay";Caption:"Giá trị đề nghị thanh toán";Style:"Format:""N0"";DataType:System.Decimal;TextAlign:GeneralCenter;";}	7{Name:"GT_ConLai";Caption:"Giá trị còn lại";Style:"Format:""N0"";DataType:System.Decimal;TextAlign:GeneralCenter;";}	</value>
+  </data>
+  <data name="fg_chitiet.StyleInfo" xml:space="preserve">
+    <value>Normal{WordWrap:True;Border:Flat,1,Gainsboro,Both;}	Alternate{WordWrap:True;}	Fixed{Display:Stack;Font:Tahoma, 8.25pt, style=Bold;BackColor:252, 213, 180;ForeColor:ControlText;Margins:1, 0, 0, 0;TextAlign:CenterCenter;TextEffect:Flat;TextDirection:Normal;ImageAlign:CenterCenter;ImageSpacing:2;Trimming:None;WordWrap:True;Border:Flat,1,ControlDark,Both;BackgroundImageLayout:Hide;}	Highlight{Font:Tahoma, 8.25pt;BackColor:Khaki;ForeColor:Black;WordWrap:True;}	Focus{Font:Tahoma, 8.25pt, style=Bold;BackColor:Khaki;ForeColor:Black;WordWrap:True;}	Editor{WordWrap:True;}	Search{BackColor:Highlight;ForeColor:HighlightText;}	Frozen{BackColor:Beige;WordWrap:True;}	NewRow{ForeColor:GrayText;WordWrap:True;}	EmptyArea{BackColor:White;WordWrap:True;Border:Flat,1,ControlDarkDark,Both;}	SelectedColumnHeader{}	SelectedRowHeader{}	GrandTotal{BackColor:Black;ForeColor:White;}	Subtotal0{BackColor:DodgerBlue;ForeColor:White;}	Subtotal1{BackColor:Goldenrod;ForeColor:White;}	Subtotal2{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal3{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal4{BackColor:ControlDarkDark;ForeColor:White;}	Subtotal5{BackColor:ControlDarkDark;ForeColor:White;}	FilterEditor{WordWrap:True;}	FirstCustomStyle{}	FrozenAlternate{}	</value>
+  </data>
+</root>

@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TNG_TaiSan", "TNG_TaiSan\TNG_TaiSan.csproj", "{DF816759-5DBA-41A1-AE23-37CCA293E812}"
+EndProject
+Global
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 2
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://123.30.154.88:8080/tfs/sonha
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = TNG_TaiSan\\TNG_TaiSan.csproj
+		SccProjectName1 = TNG_TaiSan
+		SccLocalPath1 = TNG_TaiSan
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF816759-5DBA-41A1-AE23-37CCA293E812}.Debug|x86.ActiveCfg = Debug|x86
+		{DF816759-5DBA-41A1-AE23-37CCA293E812}.Debug|x86.Build.0 = Debug|x86
+		{DF816759-5DBA-41A1-AE23-37CCA293E812}.Release|x86.ActiveCfg = Release|x86
+		{DF816759-5DBA-41A1-AE23-37CCA293E812}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
